@@ -21,8 +21,10 @@ export const levelName = () => (Q.mode === 'auto' ? 'auto' : Q.mode);
 export const levelKey = () => (Q.mode === 'auto' ? Q.auto : Q.mode);
 export function get(opt) { if (opt in GFX.custom) return GFX.custom[opt]; return opt === 'volume' ? 0.7 : PRESETS[levelKey()][opt]; }
 export function setOption(opt, v) { GFX.custom[opt] = v; save(); }
-export function setLevel(mode) { Q.mode = mode; if (mode === 'bas') Q.shadows = false; else if (mode === 'haut') Q.shadows = true; const vol = GFX.custom.volume; GFX.custom = vol === undefined ? {} : { volume: vol }; saveQ(); save(); }
-export function setShared(k, v) { Q[k] = v; saveQ(); }
+export function setLevel(mode) { Q.mode = mode; if (mode === 'bas') Q.shadows = false; else if (mode === 'haut') Q.shadows = true; const vol = GFX.custom.volume; GFX.custom = vol === undefined ? {} : { volume: vol }; saveQ(); save(); notify(); }
+export function setShared(k, v) { Q[k] = v; saveQ(); notify(); }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(GFX.custom)); } catch { /* ignore */ } };
 const saveQ = saveShared;
+// quality.js (distance, ombres, images/s) écoute cet événement pour appliquer le réglage tout de suite
+const notify = () => { try { dispatchEvent(new CustomEvent('gamesettings', { detail: { ...Q } })); } catch { /* ignore */ } };
 export { Q, LEVELS, level };

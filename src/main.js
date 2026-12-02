@@ -1,4 +1,4 @@
-// Chantier & Carrière : boucle de jeu. Terrain déformable, 5 engins (chargeuse, pelle, tombereau, bouteur, camion benne),
+// Front de Taille (ancien nom : Chantier & Carrière) : boucle de jeu. Terrain déformable, 5 engins (chargeuse, pelle, tombereau, bouteur, camion benne),
 // concasseur, camions clients, commandes, carburant, usure, tirs de mine, météo et jour/nuit, boutique et carrière.
 import * as THREE from 'three';
 import { patch } from '../../../assets/perf.js';

@@ -1,5 +1,8 @@
-# Chantier & Carrière
+# Front de Taille
 
+Lancer : depuis `web/`, `npx --yes http-server . -p 5180 -c-1 -o`, puis http://localhost:5180/loisirs/chantier-carriere/ (configuration `site` de `web/.claude/launch.json`).
+
+Ancien nom : Chantier & Carrière. Le dossier et les clés de sauvegarde gardent l'ancien nom.
 Simulateur de carrière en 3D (Three.js r186, modules ES, sans build). Tu diriges une carrière : tir de mine, creusage, transport, concassage, chargement des camions clients, commandes, carburant, usure.
 
 ## La chaîne de production
@@ -41,7 +44,7 @@ Argent, XP et 6 grades (Manœuvre → Directeur). Carburant (1,25 €/L à la st
 
 ## Réglages
 
-Menu Graphismes : qualité Auto/Haut/Moyen/Bas, ombres, 30 FPS (communs aux jeux du site), résolution, reflets, phares de nuit, pluie, volume. Menu Heure et météo : dégagé / pluie / brouillard, heure, écoulement du temps.
+Menu Graphismes : qualité Auto/Haut/Moyen/Bas, ombres, distance d'affichage (courte/normale/longue), petits objets lointains, 30 FPS (communs aux jeux du site), résolution, reflets, phares de nuit, pluie, volume. Menu Heure et météo : dégagé / pluie / brouillard, heure, écoulement du temps.
 
 ## Arborescence
 
@@ -72,3 +75,4 @@ Résumé de ce que fait le code, tenu à jour à chaque modification : le lire s
 - **Engins** : procéduraux (pas de .glb), `src/machines/` (`kit.js` : cabine, œil du conducteur à (0 ; 1,34 ; −0,34)).
 - **Caméras (C, `src/camera.js`)** : Vue poursuite, Vue éloignée, Vue cabine. La vue cabine suit l'inclinaison de l'engin (quaternion de la machine, pente et tas compris) plus le regard souris ; sur la pelle elle tourne avec la tourelle.
 - **Sauvegarde** : `chantier-carriere.save.v2` (+ `.terrain` pour le relief creusé), graphismes `chantier-carriere.gfx.v1`.
+- **DA (cabine et plan d'exploitation)** : scène 3D de la carrière assombrie en fond ; accueil = un panneau gris (titre, phrase, cinq actions au plus) ; pause, réglages, engins, boutique, aide = même panneau ; bilan = bon de pesée (`Menu.js`, classe `.ticket`) ; HUD = cadrans à aiguille pilotés par `--v` (`src/ui/Hud.js`). Jaune de chantier réservé à l'accent (bouton principal, sélection) ; un seul liseré hachuré, sur les alertes. Styles : `style.css`. Polices : Barlow et IBM Plex Mono (Google Fonts, secours système). Bouton pause : `#pause-btn` (hors HUD). Aucun .glb, aucune image.
