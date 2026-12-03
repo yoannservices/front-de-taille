@@ -1,6 +1,6 @@
 # Front de Taille
 
-Lancer : depuis `web/`, `npx --yes http-server . -p 5180 -c-1 -o`, puis http://localhost:5180/loisirs/chantier-carriere/ (configuration `site` de `web/.claude/launch.json`).
+Lancer : depuis `web/`, `npx --yes http-server . -p 5180 -c-1 -o`, puis http://localhost:5180/loisirs/front-de-taille/ (configuration `site` de `web/.claude/launch.json`).
 
 Ancien nom : Chantier & Carrière. Le dossier et les clés de sauvegarde gardent l'ancien nom.
 Simulateur de carrière en 3D (Three.js r186, modules ES, sans build). Tu diriges une carrière : tir de mine, creusage, transport, concassage, chargement des camions clients, commandes, carburant, usure.
@@ -66,7 +66,7 @@ node test/logic.mjs
 node --experimental-vm-modules test/syntax.mjs
 ```
 
-Puis `loisirs/chantier-carriere/index.html` via le serveur `site`. Les modèles sont procéduraux (aucun .glb libre de droits pour ce matériel). Non vérifié : conduite à la manette réelle, son, FPS sur un vrai GPU.
+Puis `loisirs/front-de-taille/index.html` via le serveur `site`. Les modèles sont procéduraux (aucun .glb libre de droits pour ce matériel). Non vérifié : conduite à la manette réelle, son, FPS sur un vrai GPU.
 
 ## Fiche technique
 
