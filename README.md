@@ -1,6 +1,6 @@
-# Front de Taille
+# Engins de chantier – Front de Taille
 
-Lancer : depuis `web/`, `npx --yes http-server . -p 5180 -c-1 -o`, puis http://localhost:5180/loisirs/front-de-taille/ (configuration `site` de `web/.claude/launch.json`).
+Lancer : depuis `web/`, `npx --yes http-server . -p 5180 -c-1 -o`, puis http://localhost:5180/loisirs/engins-chantier-front-de-taille/ (configuration `site` de `web/.claude/launch.json`).
 
 Ancien nom : Chantier & Carrière. Le dossier et les clés de sauvegarde gardent l'ancien nom.
 Simulateur de carrière en 3D (Three.js r186, modules ES, sans build). Tu diriges une carrière : tir de mine, creusage, transport, concassage, chargement des camions clients, commandes, carburant, usure.
@@ -66,7 +66,7 @@ node test/logic.mjs
 node --experimental-vm-modules test/syntax.mjs
 ```
 
-Puis `loisirs/front-de-taille/index.html` via le serveur `site`. Les modèles sont procéduraux (aucun .glb libre de droits pour ce matériel). Non vérifié : conduite à la manette réelle, son, FPS sur un vrai GPU.
+Puis `loisirs/engins-chantier-front-de-taille/index.html` via le serveur `site`. Les modèles sont procéduraux (aucun .glb libre de droits pour ce matériel). Non vérifié : conduite à la manette réelle, son, FPS sur un vrai GPU.
 
 ## Fiche technique
 
@@ -76,3 +76,7 @@ Résumé de ce que fait le code, tenu à jour à chaque modification : le lire s
 - **Caméras (C, `src/camera.js`)** : Vue poursuite, Vue éloignée, Vue cabine. La vue cabine suit l'inclinaison de l'engin (quaternion de la machine, pente et tas compris) plus le regard souris ; sur la pelle elle tourne avec la tourelle.
 - **Sauvegarde** : `chantier-carriere.save.v2` (+ `.terrain` pour le relief creusé), graphismes `chantier-carriere.gfx.v1`.
 - **DA (cabine et plan d'exploitation)** : scène 3D de la carrière assombrie en fond ; accueil = un panneau gris (titre, phrase, cinq actions au plus) ; pause, réglages, engins, boutique, aide = même panneau ; bilan = bon de pesée (`Menu.js`, classe `.ticket`) ; HUD = cadrans à aiguille pilotés par `--v` (`src/ui/Hud.js`). Jaune de chantier réservé à l'accent (bouton principal, sélection) ; un seul liseré hachuré, sur les alertes. Styles : `style.css`. Polices : Barlow et IBM Plex Mono (Google Fonts, secours système). Bouton pause : `#pause-btn` (hors HUD). Aucun .glb, aucune image.
+
+
+## Interface (2026-12-11)
+Thème sombre et calme (bloc daté à la fin de la feuille de style).

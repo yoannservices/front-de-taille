@@ -239,3 +239,7 @@ html.ui-mini:not(.at-home) .ui-bar { opacity: 0 !important; visibility: hidden !
   .keys div { grid-template-columns: 120px 1fr; } .box-head { padding: 16px 18px 12px; } .box-body { padding: 14px; }
   .box-gfx .box-body { grid-template-columns: 1fr; }
 }
+
+/* ---------- 2026-12-11 : sombre, calme, élégant ---------- */
+:root{--bg:#12110f;--panel:#1b1a17;--panel-2:#23211d;--panel-in:#171613;--line:#2f2c27;--line-2:#403c35;--txt:#e9e5dc;--muted:#a29c90;--accent:#c9ad72}
+button{border-radius:999px}

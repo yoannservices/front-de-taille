@@ -72,7 +72,7 @@ export class Menu {
     return `<section class="home" aria-labelledby="home-title">
       <div class="home-panel">
         <p class="kicker">Carrière · exploitation</p>
-        <h1 id="home-title" class="title">${NAME}</h1>
+        <h1 id="home-title" class="title"><small class="genre" style="display:block;font-size:max(14px,.32em);letter-spacing:.04em;line-height:1.6">Engins de chantier</small>${NAME}</h1>
         <p class="lede">Abattage, chargement, transport et livraison : une carrière à faire tourner.</p>
         <nav class="home-nav">
           ${btn('data-act="resume"', 'Jouer', 'go big')}
