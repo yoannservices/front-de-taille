@@ -243,3 +243,10 @@ html.ui-mini:not(.at-home) .ui-bar { opacity: 0 !important; visibility: hidden !
 /* ---------- 2026-12-11 : sombre, calme, élégant ---------- */
 :root{--bg:#12110f;--panel:#1b1a17;--panel-2:#23211d;--panel-in:#171613;--line:#2f2c27;--line-2:#403c35;--txt:#e9e5dc;--muted:#a29c90;--accent:#c9ad72}
 button{border-radius:999px}
+
+/* ---------- 2026-12-11 : affichage en jeu allégé ---------- */
+#hud #plant{display:none!important}
+#hud #topbar,#hud #orders,#hud #side,#hud #drive,#hud #tuto{background:rgba(10,12,16,.55)!important;border-color:transparent!important;box-shadow:none!important;border-radius:12px}
+#hud #side{transform:scale(.78);transform-origin:left bottom;opacity:.85}
+#hud #drive{transform:scale(.78);transform-origin:center bottom;opacity:.85}
+#hud #fleet{transform:scale(.78);transform-origin:right bottom;opacity:.85}
